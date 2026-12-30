@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "aseprite": {
+      "command": "python",
+      "args": [
+        "-B",
+        "${PLUGIN_ROOT}/scripts/launch.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "timeoutSeconds": 300
+    }
+  }
+}

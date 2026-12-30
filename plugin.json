@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pixelwright",
+  "displayName": "Pixelwright",
+  "version": "26.1230.0",
+  "description": "Plan complete native pixel colors before drawing in Aseprite, delegate isolated rendering and independent visual review, and export a verified multi-layer ASE and atlas.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Plan and draw a multi-layer pixel asset in this project with Pixelwright",
+    "Revise a bounded region or palette on an accepted asset and re-export its atlas",
+    "Run Pixelwright doctor to verify the Python runtime and Aseprite readiness"
+  ],
+  "author": {
+    "name": "charlesbases",
+    "url": "https://github.com/charlesbases"
+  },
+  "homepage": "https://github.com/charlesbases/agy-plugin-pixelwright",
+  "repository": "https://github.com/charlesbases/agy-plugin-pixelwright",
+  "license": "Apache-2.0",
+  "keywords": [
+    "aseprite",
+    "pixel-art",
+    "sprites",
+    "atlas",
+    "verification"
+  ]
+}
